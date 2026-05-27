@@ -1,0 +1,12 @@
+__pycache__/
+.vscode/  
+results/
+
+*.txt
+*.zip
+*.png
+datasets/
+exps/
+
+shapenetcore_partanno_segmentation_benchmark_v0_normal/
+coco_captioning/
